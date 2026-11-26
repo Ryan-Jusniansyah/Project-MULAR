@@ -1,0 +1,61 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7abc3dbfe57c4ad49b19309f187d9e1a, type: 3}
+  m_Name: LightshipSettings
+  m_EditorClassIdentifier: 
+  _apiKey: eyJhbGciOiJSUzI1NiIsImtpZCI6ImJmZWQxMTFjLTEyYTMtNDY4Ni04NDExLTg2ZmZhODY5MjhiNSIsInR5cCI6IkpXVCJ9.eyJzZXJ2aWNlQWNjb3VudElkIjoiNjlhNzVlOTYtNDk0YS00OGZhLWFmZTctMmUxYWQyNzQwYWNkIiwidG9rZW5Vc2UiOiJrZXlfYWNjZXNzIiwic2NvcGUiOiJmdWxsIiwic3ViIjoiNjlhNzVlOTYtNDk0YS00OGZhLWFmZTctMmUxYWQyNzQwYWNkIiwiaXNzIjoibmlhbnRpYy1zcGF0aWFsIiwiYXVkIjoiaHR0cHM6Ly92cHMtZnJvbnRlbmQubmlhbnRpY3NwYXRpYWwuY29tLGh0dHBzOi8vdnBzLWZyb250ZW5kLWdycGMubmlhbnRpY3NwYXRpYWwuY29tLGh0dHBzOi8vc3RvcmFnZS1zZXJ2aWNlLm5pYW50aWNzcGF0aWFsLmNvbSxodHRwczovL3N0b3JhZ2Utc2VydmljZS1ncnBjLm5pYW50aWNzcGF0aWFsLmNvbSxodHRwczovL3Zwcy1jb3ZlcmFnZS1hcGkubmlhbnRpY3NwYXRpYWwuY29tLGh0dHBzOi8vc2Nhbml2ZXJzZS5uaWFudGljc3BhdGlhbC5jb20saHR0cHM6Ly9wb3J0YWwtYmFja2VuZC1hcGkubmlhbnRpY3NwYXRpYWwuY29tLGh0dHBzOi8vcG9ydGFsLXdlYi5uaWFudGljc3BhdGlhbC5jb20iLCJleHAiOjE3NzY3ODc2MjksImlhdCI6MTc3Njc4NDAyOX0.AEvGmTvmBArDJD8ptsaRimuf1KJwYUiW7esF-xOhfutUteK5FXa2X1tll3Of3eAx0vG8f0Zo9vmxkqXvdfGcTWP0dNn9F-LeMWcwbTPu2nquIdp6WKWL8UFDuun5VfrZLJ_1iHXu4xQkBd1MCsOJ-HziUBSsaVDZjoWK1MeQDXnSQ5J-BZWM8EbNwZQo4vF0dqE9cLx-r-S5QsXVrfDS-NZSFIVLlJlQJUrfKbH2p-Gum9g4bwZ7nYegJsev-wTlQlHs6GO3roPpc18BZPUPivF8_mmGixxK3O4OaDFIVBMfljVPA_7csfQ_52XOBR4ifePwVrieYJTuAHHTQXINUw
+  _useLightshipDepth: 1
+  _preferLidarIfAvailable: 1
+  _useLightshipMeshing: 1
+  _useLightshipSemanticSegmentation: 1
+  _useLightshipScanning: 1
+  _useLightshipPersistentAnchor: 1
+  _useLightshipObjectDetection: 1
+  _useLightshipWorldPositioning: 1
+  _locationAndCompassDataSource: 0
+  _spoofLocationInfo:
+    _latitude: 37.795322
+    _longitude: -122.39243
+    _timestamp: 123456
+    _altitude: 16
+    _horizontalAccuracy: 10
+    _verticalAccuracy: 10
+  _spoofCompassInfo:
+    _magneticHeading: 90
+    _trueHeading: 1.43
+    _headingAccuracy: 1
+    _rawVector: {x: 0.1, y: 0.2, z: 0.3}
+    _timestamp: 123456
+  _unityLogLevel: 3
+  _fileLogLevel: 5
+  _stdoutLogLevel: 5
+  _lightshipSimulationParams:
+    _useZBufferDepth: 1
+    _useSimulationPersistentAnchor: 1
+    _simulationPersistentAnchorParams:
+      m_minimumAnchorDiscoveryTimeSeconds: 1
+      m_maximumAnchorDiscoveryTimeSeconds: 2
+      m_applyTranslationalOffset: 0
+      m_translationalOffsetSeverityMeters: 0.05
+      m_applyRotationalOffset: 0
+      m_rotationalOffsetSeverityDegrees: 1
+      m_surfaceAnchorFailure: 0
+      m_trackingStateReason: 0
+  _devicePlaybackSettings:
+    _usePlayback: 0
+    _playbackDatasetPath: 
+    _runPlaybackManually: 0
+    _loopInfinitely: 0
+    _numberOfIterations: 1
+    _startFrame: 0
+    _endFrame: -1
+  _authBuildSettings: {fileID: 11400000, guid: ab4e689cf4a2104419a7f63bb35b5ee0, type: 2}
